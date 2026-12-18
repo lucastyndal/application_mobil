@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView android:id="@+id/tvDerniere"
+        android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+    <EditText android:id="@+id/etNom"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Nom (pour l'inscription)"/>
+
+    <EditText android:id="@+id/etEmail"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Email" android:inputType="textEmailAddress"/>
+
+    <EditText android:id="@+id/etMdp"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Mot de passe" android:inputType="textPassword"/>
+
+    <Button android:id="@+id/btnConnexion"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Se connecter"/>
+
+    <Button android:id="@+id/btnInscription"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Créer un compte"/>
+</LinearLayout>
